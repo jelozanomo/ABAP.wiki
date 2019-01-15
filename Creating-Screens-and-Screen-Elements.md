@@ -19,7 +19,7 @@ Para crear una pantalla a partir de la lista de objetos en el Navegador de objet
 
 ## Segunda Forma
 
-En el código del programa ABAP, por medio de la instrucción,` **SET SCREEN** _##`_ 
+En el código del programa ABAP, por medio de la instrucción,** ` SET SCREEN _##_`** 
 ó `**CALL SCREEN** _##_`  y haciendo doble click en el numero. 
 
 ## LAYOUT SCREEN PAINTER
