@@ -46,5 +46,11 @@ Puede crear los siguientes elementos de pantalla:
 * Area Subscreen
 * Control table
 * Control Custom
-* Icon Status
+* Icon Status.
+
+## Configurar los Atributos de los elementos de pantalla
+
+Cada elemento creado en diseño de la pantalla se almacena en un "Tabla" el cual enumera y alamacena cada nombre y atributo de cada elemento, los cuales puede ver en el pestaña de Lista elem. 
+
+![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN4.png?raw=true)
 
