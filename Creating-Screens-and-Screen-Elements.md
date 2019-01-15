@@ -1,1 +1,14 @@
-etw w
+Para crear una pantalla debe realizar los siguientes pasos: 
+
+![](https://github.com/jelozanomo/ABAP-410/blob/master/scree.png?raw=true)
+
+* Atributos generales de la pantalla
+* Diseño de pantalla con los elementos de pantalla necesidad.
+* establecer atributos de elementos de pantalla
+* Logica de flujo.
+
+Para crear una pantalla a partir de la lista de objetos en el Navegador de objetos, realiza los siguientes pasos:
+
+1. Crea un nuevo objeto de desarrollo con el tipo Pantalla. Abra el menú contextual de un programa de diálogo y seleccione Crear → Pantalla. En el cuadro de diálogo, ingrese un número, por ejemplo, 100, en el campo Número de pantalla y presione Entrar. El Object Navigator abre el Screen Painter.
+
+2. Ingrese los atributos obligatorios de la pantalla, tales como: texto corto y tipo de pantalla. El tipo de pantalla predeterminado es Normal
