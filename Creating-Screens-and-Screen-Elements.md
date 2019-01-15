@@ -66,4 +66,28 @@ En la lógica de flujo determinas cada parte del código por medio de la modular
 
 Puede crear un modulo con doble click en el nombre del modulo `<nombre_module>` e indicando en que sección del programa desea incluirlo. 
 
-Puede crear también por medio del object navigator (SE80), click derecho Crear -> módulos PBO O PAI,e indicar sección del programa desea incluirlo
+Puede crear también por medio del object navigator (SE80), click derecho Crear -> módulos PBO O PAI,e indicar sección del programa desea incluirlo.
+
+![](https://github.com/jelozanomo/ABAP-410/blob/master/screen61.PNG?raw=true)
+
+## Procces Before Output (PBO)
+
+Cuando se llegue al paso de definir la lógica del flujo de programa deberá establecer todos los procesos antes de la salida.
+
+se establece el `SET PF-STATUS 'STATUS_0110' ` y el  `SET TITLEBAR 'xxx'.`
+
+## Procces After Input (PAI)
+
+Luego de haber definido cada proceso PBO deberá establecer los procesos después de la entrada (PAI).
+Ejemplo:
+`MODULE USER_COMMAND_0110 INPUT.
+ CASE SY-UCOMM.
+   WHEN 'BACK'.
+     SET SCREEN 0.
+   WHEN 'UP'.
+     LEAVE TO SCREEN 0.
+   WHEN 'LTS'.
+     LEAVE TO SCREEN 120.
+ ENDCASE.
+ENDMODULE.`
+
