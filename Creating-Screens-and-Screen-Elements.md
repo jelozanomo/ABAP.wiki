@@ -50,7 +50,7 @@ Puede crear los siguientes elementos de pantalla:
 
 ## Configurar los Atributos de los elementos de pantalla
 
-Cada elemento creado en diseño de la pantalla se almacena en un "Tabla" el cual enumera y alamacena cada nombre y atributo de cada elemento, los cuales puede ver en el pestaña de Lista elem. 
+Cada elemento creado en el screen painter se almacena en un "Tabla" cada nombre y atributo de cada elemento, los cuales puede ver en el pestaña de Lista elem de cada dynpro creada. 
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN4.png?raw=true)
 
