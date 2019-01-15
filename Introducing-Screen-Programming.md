@@ -15,4 +15,21 @@ los elementos de texto, campos de I/O, iconos de estado, checkboxes, radiobutton
 
 los elementos como los tabstrip, tablecontrol, subscreen tienen atributos generales y otros especiales.
 
+**LAS PANTALLAS TIENEN ATRIBUTOS**
 
+Cuando creas la pantalla de cualquiera de las 2 formas se deben especificar ciertos atributos según la necesidad que se tenga, dentro de los atributos de una pantalla se encuentran los siguientes: 
+
+* Atributos de administración (programa, numero de screen, breve descripción, grupo de screen, status, lenguaje).
+* Atributos de type de screen.
+* Size  (Static y Dynamic).
+* Secuencia (siguiente pantalla).
+* Settings (cursor position, hold data).
+
+
+Una pantalla consta de una imagen de pantalla que contiene elementos que asu vez tiene atributos, de igual manera con tiene una lógica de flujo.
+
+La _Lógica de flujo_ es un programa que contiene de forma modula rizada de como se ejecutara esa pantalla. 
+las pantallas tiene en si varios componentes los atributos de pantalla, los elementos de pantalla -sus atributos y la lógica de flujo. 
+
+
+ 
