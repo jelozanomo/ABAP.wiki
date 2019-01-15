@@ -27,3 +27,9 @@ Por medio de la opción **layout** puede crear elementos de pantalla de forma gr
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN2.png?raw=true)
 
+De igual manera puede diseñar campos en una dynpro con campos definidos en su programa ABAP.
+
+## Creación de un diseño de pantalla
+
+Por medio de layout puede insertar diferentes tipos de elementos de pantalla con solo seleccionar, posicionar y definición de atributos.
+
