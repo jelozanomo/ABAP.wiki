@@ -33,5 +33,18 @@ De igual manera puede diseñar campos en una dynpro con campos definidos en su p
 
 Por medio de layout o Screen painter  puede insertar diferentes tipos de elementos de pantalla con solo seleccionar, posicionar y definición de atributos, El editor gráfico o conocido como Screen Painter permite por medio de una barra de elementos en la margen izquierda la selección del elemento. 
 
-             ![](https://github.com/jelozanomo/ABAP-410/blob/master/screen3.png?raw=true)
+![](https://github.com/jelozanomo/ABAP-410/blob/master/screen3.png?raw=true)
+
+Puede crear los siguientes elementos de pantalla:
+* Campos de texto
+* Campos de I/O
+* Casillas de seleccion
+* Botón de Selección 
+* Boto o pulsador
+* Tabstrip
+* Marco
+* Area Subscreen
+* Control table
+* Control Custom
+* Icon Status
 
