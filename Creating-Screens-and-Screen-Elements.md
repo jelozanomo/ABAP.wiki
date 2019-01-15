@@ -4,7 +4,7 @@ Para crear una pantalla debe realizar los siguientes pasos:
 
 * Atributos generales de la pantalla
 * Diseño de pantalla con los elementos de pantalla necesidad.
-* establecer atributos de elementos de pantalla
+* Establecer atributos de elementos de pantalla
 * Logica de flujo.
 
 Para crear una pantalla a partir de la lista de objetos en el Navegador de objetos, realiza los siguientes pasos:
