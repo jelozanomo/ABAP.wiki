@@ -54,3 +54,6 @@ Cada elemento creado en el screen painter se almacena en un "Tabla" cada nombre 
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN4.png?raw=true)
 
+Para establecer cada uno de los atributos de cada elemento el screen Painter proporciona una herramienta (F2), que permite definir claramente y por cada tipo de elemento sus atributos.
+
+![](https://github.com/jelozanomo/ABAP-410/blob/master/screen5.PNG?raw=true)
