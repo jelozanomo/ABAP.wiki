@@ -23,7 +23,7 @@ En el código del programa ABAP, por medio de la instrucción, **SET SCREEN** _#
 ó **CALL SCREEN** _##_  y haciendo doble click en el numero. 
 
 ## LAYOUT
-Por medio de la opción **layout** puede crear elementos de pantalla de forma gráfica, los cuales pueden hacer referencia a campos I/O con referencia a los datos o campos del diccionario ABAP.
+Por medio de la opción **layout** puede crear elementos de pantalla de forma gráfica, los cuales pueden diseñar campos I/O con referencia a los datos o campos del diccionario ABAP.
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN2.png?raw=true)
 
