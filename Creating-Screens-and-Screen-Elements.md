@@ -100,3 +100,19 @@ Ejemplo:
 
 `ENDMODULE.`
 
+## Visibilidad de Datos
+
+Para que una pantalla y su programa ABAP puedan comunicarse, los campos de la pantalla y los campos correspondientes en el programa deben tener nombres idénticos.
+
+Los campos reconocidos por el sistema en la lista de elementos se utilizan para admitir la visualización de datos en la pantalla  y también para transportar datos modificados por el usuario.
+
+Esto ocurre automaticamente cuando obtiene las definiciones de campo  del diccionario ABAP o del programa en el editor de diseño. 
+
+Durante el procesamiento de la pantalla, comparan los campos con nombre de DYNP y ABAP.
+
+Una vez que el sistema ha procesado todos los módulos en el bloque de procesamiento de PBO, el sistema copia los contenidos de los campos en el área de Trabajo de ABAP, a sus campos correspondientes  en el área de trabajo de la pantalla.
+la pantalla y su programa ABAP asociado se comunican solo si los campos en pantalla y los campos correspondientes en el programa tiene nombres idénticos. 
+
+Antes de que el sistema procese el primer modulo del bloque de procesamiento PAI, el sistema copia el contenido de los campos en el área de trabajo de la pantalla a sus campos correspondientes en el área de trabajo ABAP. 
+
+
