@@ -80,23 +80,14 @@ se establece el `SET PF-STATUS 'STATUS_0110' ` y el  `SET TITLEBAR 'xxx'.`
 
 Luego de haber definido cada proceso PBO deberá establecer los procesos después de la entrada (PAI).
 Ejemplo:
-`MODULE USER_COMMAND_0110 INPUT.
-
- CASE SY-UCOMM.
-
-   WHEN 'BACK'.
-
-     SET SCREEN 0.
-
-   WHEN 'UP'.
-
+`MODULE USER_COMMAND_0110 INPUT.`
+` CASE SY-UCOMM.`
+   `WHEN 'BACK'.`
+     `SET SCREEN 0.`
+   `WHEN 'UP'.`
      LEAVE TO SCREEN 0.
-
    WHEN 'LTS'.
-
      LEAVE TO SCREEN 120.
-
- ENDCASE.
-
-ENDMODULE.`
+` ENDCASE.`
+`ENDMODULE.`
 
