@@ -57,3 +57,13 @@ Cada elemento creado en el screen painter se almacena en un "Tabla" cada nombre 
 Para establecer cada uno de los atributos de cada elemento el screen Painter proporciona una herramienta (F2), que permite definir claramente y por cada tipo de elemento sus atributos.
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/screen5.PNG?raw=true)
+
+## LOGICA DE FLUJO DE PANTALLAS
+
+En la lógica del flujo de pantallas se deben reconocer dos conceptos muy importantes **Process Before Output (PBO) y Process After Input (PAI)** Eventos de la lógica de flujo.  
+
+En la lógica de flujo determinas cada parte del código por medio de la modularización, que es la definición de módulos o sentencias de código  ABAP en cada unos de los eventos PBO O PAI, con la siguiente sintaxis `MODULE <nombre_module>`.
+
+Puede crear un modulo con doble click en el nombre del modulo `<nombre_module>` e indicando en que sección del programa desea incluirlo. 
+
+Puede crear también por medio del object navigator (SE80), click derecho Crear -> módulos PBO O PAI,e indicar sección del programa desea incluirlo
