@@ -22,7 +22,7 @@ Para crear una pantalla a partir de la lista de objetos en el Navegador de objet
 En el código del programa ABAP, por medio de la instrucción, **SET SCREEN** _##_ 
 ó **CALL SCREEN** _##_  y haciendo doble click en el numero. 
 
-## LAYOUT
+## LAYOUT SCREEN PAINTER
 Por medio de la opción **layout** puede crear elementos de pantalla de forma gráfica, los cuales pueden diseñar campos I/O con referencia a los datos o campos del diccionario ABAP.
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN2.png?raw=true)
@@ -31,5 +31,7 @@ De igual manera puede diseñar campos en una dynpro con campos definidos en su p
 
 ## Creación de un diseño de pantalla
 
-Por medio de layout puede insertar diferentes tipos de elementos de pantalla con solo seleccionar, posicionar y definición de atributos.
+Por medio de layout o Screen painter  puede insertar diferentes tipos de elementos de pantalla con solo seleccionar, posicionar y definición de atributos, El editor gráfico o conocido como Screen Painter permite por medio de una barra de elementos en la margen izquierda la selección del elemento. 
+
+`<center>`![](https://github.com/jelozanomo/ABAP-410/blob/master/screen3.png?raw=true)`</center>`
 
