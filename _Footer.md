@@ -1,1 +1,1 @@
-Descrito por Ing de Sistemas Consultor ABAP
+Descrito por Ing de Sistemas Consultor ABAP Jhon Edison Lozano Montenegro
