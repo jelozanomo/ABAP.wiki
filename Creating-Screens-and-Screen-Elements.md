@@ -12,3 +12,5 @@ Para crear una pantalla a partir de la lista de objetos en el Navegador de objet
 1. Crea un nuevo objeto de desarrollo con el tipo Pantalla. Abra el menú contextual de un programa de diálogo y seleccione Crear → Pantalla. En el cuadro de diálogo, ingrese un número, por ejemplo, 100, en el campo Número de pantalla y presione Entrar. El Object Navigator abre el Screen Painter.
 
 2. Ingrese los atributos obligatorios de la pantalla, tales como: texto corto y tipo de pantalla. El tipo de pantalla predeterminado es Normal
+
+3. Especifique el número de la siguiente pantalla en el campo Pantalla siguiente. Si ingresa 0 (o no ingresa ningún valor), el sistema reanuda el procesamiento desde el punto donde estaba la pantalla
