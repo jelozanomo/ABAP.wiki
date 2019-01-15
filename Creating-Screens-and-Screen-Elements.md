@@ -17,7 +17,13 @@ Para crear una pantalla a partir de la lista de objetos en el Navegador de objet
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/screen1.png?raw=true)
 
-## **Segunda Forma **
+## Segunda Forma
 
-En el codigo del programa ABAP, por medio de la instrucción, **SET SCREEN** _##_ 
-ó **CALL SCREEN** _##_ 
+En el código del programa ABAP, por medio de la instrucción, **SET SCREEN** _##_ 
+ó **CALL SCREEN** _##_  y haciendo doble click en el numero. 
+
+## LAYOUT
+Por medio de la opción **layout** puede crear elementos de pantalla de forma gráfica, los cuales pueden hacer referencia a campos I/O con referencia a los datos o campos del diccionario ABAP.
+
+![](https://github.com/jelozanomo/ABAP-410/blob/master/SCREEN2.png?raw=true)
+
