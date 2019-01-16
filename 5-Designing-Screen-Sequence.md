@@ -1,6 +1,6 @@
 ## Diseño de Secuencias de Pantallas.
 
-El diseño o programación de la secuencia de pantallas, siguiente a la acción de un usuario se debe establecer en como el proceso de ordenar un camino a seguir sin ser algo engorroso o confuso, y debe ser debidamente establecido en el diseño del requerimiento pensando expresamente en darle un claro y exitoso proceso a cada transacción.
+El diseño o programación de la secuencia de pantallas siguientes a la acción del usuario se debe establecer como el proceso de crear un camino a seguir, sin ser algo engorroso o confuso, y debe ser debidamente establecido en el diseño del requerimiento pensando expresamente en darle un claro y exitoso proceso a cada transacción.
 
 para determinar la secuencia de pantallas usted tiene varias instrucciones y formas de realizar entra las cuales es generar una secuencia estática o de forma dinámica.  
 
