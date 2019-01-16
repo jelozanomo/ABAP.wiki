@@ -4,7 +4,7 @@ El diseño o programación de la secuencia de pantallas siguientes a la acción 
 
 Para determinar la secuencia de pantallas usted tiene varias instrucciones y formas de realizar entra las cuales es generar una secuencia estática o de forma dinámica.  
 
-Para transacciones complejas, es posible que necesite utilizar varias pantallas, usted especifica la pantalla inicial cuando crea la pantalla y determinado el exigencia determina cual es la dynpro siguiente dependiendo la entrada del usuario. 
+Para transacciones complejas, es posible que necesite utilizar varias pantallas, usted especifica la pantalla inicial cuando crea la pantalla y determinado la exigencia determina cual es la dynpro siguiente dependiendo la entrada del usuario. 
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SECUENCIA%20STATICA.png)
 Para configurar una pantalla de forma estática se debe dirigir al campo de  pantalla siguiente en los atributos de la pantalla. 
