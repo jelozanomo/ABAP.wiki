@@ -9,8 +9,46 @@ para transacciones complejas, es posible que necesite utilizar varias pantallas,
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/SECUENCIA%20STATICA.png)
 Para configurar una pantalla de forma estática se debe dirigir al campo de  pantalla siguiente en los atributos de la pantalla. 
 
-Para anular esta pantalla siguiente durante el Runtime, debe usar la instrucción `SET SCREEN` especifican la pantalla que desee insertar en secuencia a la actual. 
+Para anular esta pantalla siguiente durante el Runtime, debe usar la instrucción `SET SCREEN` especifican la pantalla que desee insertar en secuencia a la actual, la panatalla debe pertenecer al mismo programa.
 
 ![](https://github.com/jelozanomo/ABAP-410/blob/master/secuencia%20dinamica.png)
 para configurar la secuencia Dinámica debe realizarlo en la PAI con las instrucciones como `SET SCREEN , LEAVE SCREEN, LEAVE TO SCREEN.`
+
+Para interrumpir el procesamiento de la pantalla actual y pasar a una nueva pantalla o secuencias de pantallas, use la instrucción `CALL SCREEN`. 
+
+`MODULE USER_COMMAND_0120 INPUT.`
+
+   `CASE SY-UCOMM.`
+
+   `WHEN 'STS0'.`
+
+     `SET SCREEN 0.`
+
+   `WHEN 'LS1'.`
+
+     `LEAVE TO SCREEN 110.`
+
+    `WHEN 'LTS0'.`
+
+     `LEAVE TO SCREEN 0.`
+
+   `WHEN 'LS'.`
+
+     `LEAVE SCREEN.`
+
+   `WHEN 'SS130'.`
+
+     `SET SCREEN 130.`
+
+   `WHEN 'SSLV'.`
+
+     `SET SCREEN 140.`
+
+     `LEAVE SCREEN.`
+
+ `ENDCASE`.
+
+
+### Ejemplo [SET SCREEN LEAVE SCREEN, LEAVEN TO SCREEN](https://github.com/jelozanomo/ABAP-410/blob/master/ZSCREEN_03_1.txt)
+
 
