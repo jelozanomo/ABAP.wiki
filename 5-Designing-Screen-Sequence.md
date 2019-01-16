@@ -51,4 +51,19 @@ Para interrumpir el procesamiento de la pantalla actual y pasar a una nueva pant
 
 ### Ejemplo [SET SCREEN LEAVE SCREEN, LEAVEN TO SCREEN](https://github.com/jelozanomo/ABAP-410/blob/master/ZSCREEN_03_1.txt)
 
+## Cursor Position on Screen
 
+Cuando un sistema muestra una pantalla, coloca automáticamente el cursor en el primer campo de entrada, si desea que el cursor aparezca siempre en un campo diferente, ingrese el nombre del elemento correspondiente en el campo de posición del cursor de los atributos de la pantalla.
+
+También puede indicar el campo donde se debe colocar el cursor en el evento **PBO**.
+
+Indicar el campo en el evento PBO hace que su aplicación se mas flexible. Para especificar el campo en el que debe aparecer el cursor en el programa, use la siguiente sentencia:
+
+`SET CURSOR FIELD <object_name> OFFSET <position>`.
+El <objefct_name> puede ser un nombre único de un campo de entrada con letra mayúscula entre comillas simples o una variable que contenga el nombre del objeto.
+
+Para colocar el cursor en una determinada posición dentro de un campo, use el parametro OFFSET y especifique la posición requerida en <position>.
+
+`SET CURSOR FIELD 'TEXT' OFFSET 8.`
+
+### Ejemplo [SET CURSOR](https://github.com/jelozanomo/ABAP-410/blob/master/ZSETCURSOR_03_1.txt)
