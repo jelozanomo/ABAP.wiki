@@ -6,9 +6,11 @@ para determinar la secuencia de pantallas usted tiene varias instrucciones y for
 
 para transacciones complejas, es posible que necesite utilizar varias pantallas, usted especifica la pantalla inicial cuando crea la pantalla y determinado el exigencia determina cual es la dynpro siguiente dependiendo la entrada del usuario. 
 
+![](https://github.com/jelozanomo/ABAP-410/blob/master/SECUENCIA%20STATICA.png)
 Para configurar una pantalla de forma estática se debe dirigir al campo de  pantalla siguiente en los atributos de la pantalla. 
 
 Para anular esta pantalla siguiente durante el Runtime, debe usar la instrucción `SET SCREEN` especifican la pantalla que desee insertar en secuencia a la actual. 
 
+![](https://github.com/jelozanomo/ABAP-410/blob/master/secuencia%20dinamica.png)
 para configurar la secuencia Dinámica debe realizarlo en la PAI con las instrucciones como `SET SCREEN , LEAVE SCREEN, LEAVE TO SCREEN.`
 
