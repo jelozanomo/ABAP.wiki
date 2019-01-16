@@ -1,0 +1,16 @@
+`SELECTION-SCREEN BEGIN OF BLOCK` <nombre_block> `WITH FRAME TITLE text-t01`.
+
+.....
+
+.....
+
+`SELECTION-SCREEN END OF BLOCK` <nombre_block>.
+
+Ejemplo: 
+`SELECTION-SCREEN BEGIN OF BLOCK blq4 WITH FRAME TITLE text-t04.`
+
+  `PARAMETERS: p_rdbt15 RADIOBUTTON GROUP bt4 MODIF ID gr4,`
+              `p_rdbt16 RADIOBUTTON GROUP bt4 MODIF ID gr4,`
+              `p_rdbt17 RADIOBUTTON GROUP bt4 MODIF ID gr4.`
+
+  `SELECTION-SCREEN END OF BLOCK blq4.`
